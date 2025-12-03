@@ -36,7 +36,7 @@ if __name__ == "__main__":
     accounts_list = [account1, account2, account3]
 
     # Вычисляем общий баланс с помощью классового метода
-    total_balance = BankAccount.calculate_total_balance(accounts_list)
+    total_balance = BankAccount.BankAccount.calculate_total_balance(accounts_list)
     print(f"Общий баланс всех счетов: {total_balance:.2f} руб.")
 
     # Проверка с некорректными данными
